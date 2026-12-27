@@ -15,6 +15,10 @@
         Nom de l'artiste
     </h2>
 
+    <div class="actions">
+        <a th:href="@{/artists/{id}/edit(id=${artist.id})}">Edit</a>
+    </div>
+
     <nav>
         <a th:href="@{/artists}">Retour à la liste</a>
     </nav>
